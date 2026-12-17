@@ -6054,10 +6054,10 @@
   "loading.top-level-communities": "Felső szintű kategóriák betöltése...",
 
   //"local-identifier-bmeomikk-aleph": "Other Identifier: BME OMIKK Aleph",
-  "local-identifier-bmeomikk-aleph": "Egyéb azonosító",
+  "local-identifier-bmeomikk-aleph": "BME OMIKK rekordszám",
 
   //"local-identifier-bmeomikkCallnumber": "Other Identifier: BME OMIKK call-number",
-  "local-identifier-bmeomikkCallnumber": "Egyéb azonosító",
+  "local-identifier-bmeomikkCallnumber": "BME OMIKK raktári jelzet",
 
   //"local-identifier-doi": "DOI",
   "local-identifier-doi": "Egyéb azonosító: DOI",
@@ -11155,7 +11155,7 @@
   "dc.subject.mesh": "Tárgy - MeSH",
   "dc.subject.other": "Tárgy - Egyéb",
   "dc.title": "Cím",
-  "dc.title.alternative": "Alcím",
+  "dc.title.alternative": "Cím és alcím más nyelven",
   "dc.type": "Típus",
   "dc.provenance": "Származás",
   "dc.rights.license": "Licensz",
@@ -11323,6 +11323,10 @@
   "local.identifier.mtmt": "Azonosító: MTMT",
   "local.identifier.scopus": "Azonosító: Scopus",
   "local.identifier.wos": "Azonosító: Web of Science",
+  "local.identifier.bmeomikk-aleph": "BME OMIKK rekordszám",
+  "local.other.containerBmeomikk-aleph": "BME OMIKK rekordszám",
+  "local.identifier.bmeomikkCallnumber": "BME OMIKK raktári jelzet",
+  "local.other.containerBmeomikkCallnumber": "BME OMIKK raktári jelzet",
   "local.other.containerDoi": "Forrás",
   "local.other.containerHandle": "Egyéb - Közlő mű Handle",
   "local.other.containerMtmt": "Egyéb - Közlő mű MTMT",

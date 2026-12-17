@@ -4026,7 +4026,7 @@
 
   "loading.top-level-communities": "Loading top-level communities...",
 
-  "local-identifier-bmeomikk-aleph": "Other Identifier: BME OMIKK Aleph",
+  "local-identifier-bmeomikk-aleph": "Other Identifier: BME OMIKK Bib number",
 
   "local-identifier-bmeomikkCallnumber": "Other Identifier: BME OMIKK call-number",
 
@@ -7613,6 +7613,10 @@
   "local.scale": "Scale",
   "local.technique": "Technique",
   "local.identifierLectureNotes": "Identifier Lecture Notes",
+  "local.identifier.bmeomikk-aleph": "BME OMIKK BiB Number",
+  "local.other.containerBmeomikkCallnumber": "BME OMIKK Call Number",
+  "local.other.containerBmeomikk-aleph": "BME OMIKK BiB Number",
+  "local.identifier.bmeomikkCallnumber": "BME OMIKK Call Number",
   "local.identifierReference": "Identifier Reference",
   "local.containerDateIssued": "Container Date Issued",
   "local.containerIdentifierIsbn": "Container Identifier ISBN",
